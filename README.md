@@ -1,0 +1,1 @@
+DeepSeek chat demo (static build).
